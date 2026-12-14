@@ -3,17 +3,12 @@
 }
 
 127.0.0.1:8080 {
-	@playnine host playnine.yourdomain.com
+	@playnine host playnine.binayakhadkaa.com.np
 	handle @playnine {
 		reverse_proxy localhost:3000
 	}
 
-	@portfolio host portfolio.yourdomain.com
-	handle @portfolio {
-		reverse_proxy localhost:3001
-	}
-
-	@dashboard host dashboard.yourdomain.com
+	@dashboard host dashboard.binayakhadkaa.com.np
 	handle @dashboard {
 		reverse_proxy localhost:3002
 	}
