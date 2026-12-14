@@ -1,3 +1,18 @@
 :8080 {
-	reverse_proxy localhost:3000
+    # Playnine
+    @playnine host playnine.binayakhadkaa.com.np
+    handle @playnine {
+        reverse_proxy localhost:3000
+    }
+
+    # Dashboard
+    @portfolio host dashboard.binayakhadkaa.com.np
+    handle @dashboard {
+        reverse_proxy localhost:3002
+    }
+
+    # Unknown subdomain
+    handle {
+        respond "Service not found" 404
+    }
 }
