@@ -2,7 +2,7 @@
 CONFIG = $(HOME)/Caddyfile
 
 .PHONY: help \
-	caddy-start caddy-stop caddy-reload caddy-restart caddy-status \
+	caddy-start caddy-stop caddy-reload caddy-restart caddy-status caddy-validate caddy-format \
 	pm2-start pm2-stop pm2-restart pm2-reload pm2-status pm2-logs pm2-monit
 
 # Help
@@ -15,6 +15,8 @@ help:
 	@echo "  make caddy-reload      Reload Caddy configuration"
 	@echo "  make caddy-restart     Restart Caddy"
 	@echo "  make caddy-status      Check Caddy status"
+	@echo "  make caddy-validate    Validate Caddy configuration"
+	@echo "  make caddy-format      Format Caddyfile"
 	@echo ""
 	@echo "PM2:"
 	@echo "  make pm2-start         Resurrect saved PM2 processes"
@@ -39,6 +41,12 @@ caddy-restart: caddy-stop caddy-start
 
 caddy-status:
 	@pgrep -a caddy || echo "caddy is not running"
+
+caddy-validate:
+	caddy validate --config $(CONFIG)
+
+caddy-format:
+	caddy fmt --overwrite ~/Caddyfile
 
 # PM2
 pm2-start:
