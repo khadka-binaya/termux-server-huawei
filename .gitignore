@@ -1,0 +1,24 @@
+# Personal directories
+Developer/
+
+# Sensitive files
+.ssh/
+.termux_authinfo
+
+# Cache and temporary files
+.cache/
+.npm/
+.pm2/
+.termux/
+
+# Editor / terminal configs
+.warp/
+.viminfo
+
+# Other
+.bash_history
+.local/share/pnpm
+.local/state/
+.local/share/
+caddy/instance.uuid
+caddy/last_clean.json
