@@ -22,3 +22,11 @@ Developer/
 .local/share/
 caddy/instance.uuid
 caddy/last_clean.json
+
+# Fish Shell
+# Ignore everything inside fish config
+.config/fish/*
+
+# Keep these files
+!.config/fish/config.fish
+!.config/fish/fish_plugins
