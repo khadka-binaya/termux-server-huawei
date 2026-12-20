@@ -1,0 +1,14 @@
+{
+	auto_https off
+}
+
+:8080 {
+	@dashboard host dashboard.binayakhadkaa.com.np
+	handle @dashboard {
+		reverse_proxy 127.0.0.1:3002
+	}
+
+	handle {
+		respond "Service not found" 404
+	}
+}
