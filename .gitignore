@@ -34,3 +34,6 @@ caddy/last_clean.json
 
 # Caddy runtime configuration
 .config/caddy/
+
+# Shared
+shared/

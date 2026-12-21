@@ -3,7 +3,11 @@ CONFIG = $(HOME)/Caddyfile
 
 .PHONY: help \
 	caddy-start caddy-stop caddy-reload caddy-restart caddy-status caddy-validate caddy-format \
-	pm2-start pm2-stop pm2-restart pm2-reload pm2-status pm2-logs pm2-monit
+	pm2-start pm2-stop pm2-restart pm2-reload pm2-status pm2-logs pm2-monit start-debian
+
+# Debian
+start-debian:
+	proot-distro login debian
 
 # Help
 help:
